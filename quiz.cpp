@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n, dailyUsage,totalUsage=0;
+    cout << "Enter a days: ";
+    cin >> n;
+       cout<< "Enter a daliy water uasge: ";
+            cin >> dailyUsage;
+        for( int i=0; i<n; i++){
+              cout<< "Enter a daliy water uasge: ";
+            cin >> dailyUsage;
+            totalUsage = totalUsage + dailyUsage;
+        }
+        cout << "Total daily usage: "<< totalUsage<<endl;
+       
+        int bill=0, extra=0;
+        if(totalUsage<=25){
+            bill = totalUsage * 30;
+            cout << "Bill is: "<< bill <<endl;
+        }
+        else{
+            extra = totalUsage - 25;
+            bill = (25 * 30) + (extra * 45);
+            cout << "Bill is: "<< bill<<endl;
+        }
+    return 0;
+}
